@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Epik Garaj | Modern Koleksiyon</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">Epik<span>Garaj.</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero">Ana Sayfa</a></li>
+            <li><a href="#gallery">Koleksiyon</a></li>
+            <li><a href="#contact">İstek ve Öneri</a></li>
+            <li><a href="#" id="theme-btn">🌙 Karanlık Mod</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1>Tarihe Yön Veren <br><span class="highlight">Efsanevi Makineler</span></h1>
+            <p>Sıradan arabaları unutun. Mühendislik harikası ikonik tasarımlar ve unutulmaz motor sesleri bu garajda bir araya geliyor.</p>
+
+            <a href="#gallery" class="btn-primary">Koleksiyonu Keşfet</a>
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION  -->
+    <section id="gallery" class="gallery-section">
+        <div class="section-title">
+            <h2>Özel Seçki</h2>
+            <p>Geçmişten günümüze pistlerin ve sokakların kralları.</p>
+        </div>
+
+        <div class="search-sort-container">
+            <input type="text" id="searchInput" placeholder="Efsanelerde ara...">
+            <select id="sortSelect" class="modern-select">
+                <option value="default">Sıralama Seçin</option>
+                <option value="year-asc">Yıla Göre (Eskiden Yeniye)</option>
+                <option value="year-desc">Yıla Göre (Yeniden Eskiye)</option>
+                <option value="name-asc">İsme Göre (A-Z)</option>
+                <option value="populer-asc">Popülerliğe göre(A-Z)</option>
+
+            </select>
+        </div>
+
+        <div id="car-gallery" class="grid-container"></div>
+    </section>
+
+    <!-- MODAL -->
+    <div id="carModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <img id="modal-img" src="" alt="Araba Görseli">
+            <h2 id="modal-title">Araba Adı</h2>
+            <div class="modal-details">
+                <p><strong>Üretim Yılı:</strong> <span id="modal-year"></span></p>
+                <p><strong>Motor:</strong> <span id="modal-engine"></span></p>
+                <p><strong>Beygir Gücü:</strong> <span id="modal-hp"></span></p>
+                <p id="modal-desc" class="description"></p>
+                <button id="play-sound-btn" class="sound-btn">🔊 Motor Sesini Dinle</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- İLETİŞİM FORMU -->
+    <section id="contact" class="contact-section">
+        <div class="section-title">
+            <h2>İstek ve Önerileriniz</h2>
+            <p>Eklememizi istediğiniz efsanevi arabaları veya siteyle ilgili fikirlerinizi paylaşın.</p>
+        </div>
+        
+        <div class="form-container">
+            <form id="suggestion-form" class="modern-form">
+                <div class="form-group">
+                    <label for="userName">Adınız Soyadınız</label>
+                    <input type="text" id="userName" required placeholder="Adınızı giriniz">
+                </div>
+                <div class="form-group">
+                    <label for="userEmail">E-posta Adresiniz</label>
+                    <input type="email" id="userEmail" required placeholder="ornek@mail.com">
+                </div>
+                <div class="form-group">
+                    <label for="userMessage">Mesajınız</label>
+                    <textarea id="userMessage" rows="5" required placeholder="Hangi arabayı ekleyelim? Fikirleriniz neler?"></textarea>
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%;">Gönder</button>
+            </form>
+            
+            <div id="success-message" class="success-box" style="display: none;">
+                <h3>Teşekkürler!</h3>
+                <p>Mesajınız başarıyla alındı. Garajımızı sizin fikirlerinizle büyütmeye devam edeceğiz.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER (ALT BİLGİ) -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-logo">Epik<span>Garaj.</span></div>
+            <p class="footer-text">Bu proje, otomotiv tarihine yön veren efsanevi araçları dijital bir müzede sergilemek amacıyla geliştirilmiştir.</p>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Epik Garaj. Tüm Hakları Saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
